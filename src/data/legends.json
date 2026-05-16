@@ -1,0 +1,211 @@
+{
+  "legends": [
+    {
+      "id": "chinua-achebe",
+      "name": "Chinua Achebe",
+      "birth_year": 1930,
+      "death_year": 2013,
+      "origin": "Ogidi, Anambra",
+      "category": "Literature",
+      "contribution": "Things Fall Apart – globalised Igbo cosmology; father of modern African literature.",
+      "citation": "Achebe, C. (1958). Things Fall Apart. Heinemann."
+    },
+    {
+      "id": "chimamanda-adichie",
+      "name": "Chimamanda Ngozi Adichie",
+      "birth_year": 1977,
+      "death_year": null,
+      "origin": "Enugu",
+      "category": "Literature",
+      "contribution": "Half of a Yellow Sun, Purple Hibiscus – defined the modern Igbo narrative for a global audience.",
+      "citation": "Adichie, C. N. (2006). Knopf."
+    },
+    {
+      "id": "olaudah-equiano",
+      "name": "Olaudah Equiano",
+      "birth_year": 1745,
+      "death_year": 1797,
+      "origin": "Essaka, Igboland",
+      "category": "Literature",
+      "contribution": "Pioneering autobiography that documented Igbo life before the transatlantic slave trade.",
+      "citation": "Equiano, O. (1789). London."
+    },
+    {
+      "id": "cyprian-ekwensi",
+      "name": "Cyprian Ekwensi",
+      "birth_year": 1921,
+      "death_year": 2007,
+      "origin": "Minna (Igbo parentage)",
+      "category": "Literature",
+      "contribution": "Jagua Nana – master of the urban novel and chronicler of Nigerian city life.",
+      "citation": "Ekwensi, C. (1961). Heinemann."
+    },
+    {
+      "id": "flora-nwapa",
+      "name": "Flora Nwapa",
+      "birth_year": 1931,
+      "death_year": 1993,
+      "origin": "Oguta, Imo",
+      "category": "Literature",
+      "contribution": "Efuru – the first African woman to publish an English novel.",
+      "citation": "Nwapa, F. (1966). Heinemann."
+    },
+    {
+      "id": "dr-remy-ilona",
+      "name": "Dr. Remy Ilona",
+      "birth_year": 1951,
+      "death_year": null,
+      "origin": "Oba, Anambra State",
+      "category": "Philosophy & Scholarship",
+      "contribution": "Igbo Philosophy: A Civilisation Not a Tribe – pioneering Igbo-Hebrew comparative scholarship.",
+      "key_works": ["The Igbos and Israel", "Hebrew Igbo Republics"],
+      "citation": "Ilona, R. (2014). Snaap Press."
+    },
+    {
+      "id": "victor-uchendu",
+      "name": "Prof. Victor Uchendu",
+      "birth_year": 1930,
+      "death_year": 2010,
+      "origin": "—",
+      "category": "Philosophy & Scholarship",
+      "contribution": "The Igbo of Southeast Nigeria – seminal ethnographic work.",
+      "citation": "Uchendu, V. C. (1965). Holt."
+    },
+    {
+      "id": "adiele-afigbo",
+      "name": "Prof. Adiele Afigbo",
+      "birth_year": 1937,
+      "death_year": 2009,
+      "origin": "Ihube, Okigwe",
+      "category": "History",
+      "contribution": "Ropes of Sand – defined modern Igbo historiography.",
+      "citation": "Afigbo, A. E. (1981)."
+    },
+    {
+      "id": "phyno",
+      "name": "Phyno (Chibuzor Nelson Azubuike)",
+      "birth_year": 1986,
+      "death_year": null,
+      "origin": "Enugu",
+      "category": "Music",
+      "contribution": "Igbo rap pioneer; elevated the status of Igbo language in contemporary global music.",
+      "citation": "Phyno. (2014). Penthauze."
+    },
+    {
+      "id": "flavour",
+      "name": "Flavour N'abania",
+      "birth_year": 1983,
+      "death_year": null,
+      "origin": "Enugu",
+      "category": "Music",
+      "contribution": "Modernised Igbo highlife; Nwa Baby.",
+      "citation": "Okoli, C. (2020)."
+    },
+    {
+      "id": "osita-osadebe",
+      "name": "Osita Osadebe",
+      "birth_year": 1936,
+      "death_year": 2007,
+      "origin": "Atani",
+      "category": "Music",
+      "contribution": "King of Highlife; Osondi Owendi.",
+      "citation": "Osadebe, S. O. (1984)."
+    },
+    {
+      "id": "pete-edochie",
+      "name": "Pete Edochie",
+      "birth_year": 1947,
+      "death_year": null,
+      "origin": "Enugwu-Aguleri",
+      "category": "Cinema",
+      "contribution": "Portrayed Okonkwo in Things Fall Apart; patriarch of Nollywood.",
+      "citation": "Ezenwa-Ohaeto, S. (2020)."
+    },
+    {
+      "id": "genevieve-nnaji",
+      "name": "Genevieve Nnaji",
+      "birth_year": 1979,
+      "death_year": null,
+      "origin": "Mbaise",
+      "category": "Cinema",
+      "contribution": "Lionheart – first Netflix original from Nigeria; celebrated Igbo family business.",
+      "citation": "Nnaji, G. (2018)."
+    },
+    {
+      "id": "nwankwo-kanu",
+      "name": "Nwankwo Kanu",
+      "birth_year": 1976,
+      "death_year": null,
+      "origin": "Owerri",
+      "category": "Sports",
+      "contribution": "Olympic Gold (1996); two-time African Footballer of the Year.",
+      "citation": "Kanu, N. (2012)."
+    },
+    {
+      "id": "jay-jay-okocha",
+      "name": "Jay-Jay Okocha",
+      "birth_year": 1973,
+      "death_year": null,
+      "origin": "Enugu (Anioma parentage)",
+      "category": "Sports",
+      "contribution": "Master dribbler; AFCON Champion (1994).",
+      "citation": "Okocha, A. (2015)."
+    },
+    {
+      "id": "philip-emeagwali",
+      "name": "Prof. Philip Emeagwali",
+      "birth_year": 1954,
+      "death_year": null,
+      "origin": "Akure (Igbo parents)",
+      "category": "Science",
+      "contribution": "Pioneered supercomputing research; Gordon Bell Prize winner.",
+      "citation": "Emeagwali, P. (2021)."
+    },
+    {
+      "id": "charles-soludo",
+      "name": "Prof. Charles Soludo",
+      "birth_year": 1960,
+      "death_year": null,
+      "origin": "Isuofia",
+      "category": "Science",
+      "contribution": "Economist; former CBN Governor; intellectual leader in Igbo governance.",
+      "citation": "Soludo, C. C. (2006)."
+    },
+    {
+      "id": "theophilus-okere",
+      "name": "Msgr. Prof. Theophilus Okere",
+      "birth_year": 1930,
+      "death_year": 2023,
+      "origin": "—",
+      "category": "Philosophy & Scholarship",
+      "contribution": "African Philosophy – pioneer in articulating African thought as rational and distinct.",
+      "citation": "Okere, T. (1983)."
+    }
+  ],
+  "nwunye_anyi": [
+    {
+      "name": "Lizzie Ogbara",
+      "origin": "Scottish",
+      "contribution": "Founded Girls' Guide to Ogwashi-Ukwu; documented Ukwuani/Igbo traditions.",
+      "citation": "Ogbara, L. (2018)."
+    },
+    {
+      "name": "Christina E. H. Toby",
+      "origin": "English",
+      "contribution": "First female President of Lionheart Society, Ogidi.",
+      "citation": "Ezenwa-Ohaeto, S. (2015)."
+    },
+    {
+      "name": "Mrs. O. F. Omo-Fadaka",
+      "origin": "Yoruba",
+      "contribution": "Igbo language education in Lagos; promoted cultural preservation.",
+      "citation": "Fafunwa, B. (1974)."
+    },
+    {
+      "name": "Sister Mary Gloria Njoku",
+      "origin": "Missionary",
+      "contribution": "Secondary education for girls in Owerri.",
+      "citation": "Njoku, M. G. (2011)."
+    }
+  ]
+}

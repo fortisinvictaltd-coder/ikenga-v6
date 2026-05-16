@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is IKENGA?",
+    "answer": "IKENGA is a world-class content creation platform designed for speed and efficiency.",
+    "keywords": "ikenga,platform,what"
+  },
+  {
+    "question": "How do I upgrade to Pro?",
+    "answer": "Go to the Pricing page and click on the 'Upgrade' button. Since this is a demo, it will instantly enable Pro features.",
+    "keywords": "upgrade,pro,payment,subscription"
+  },
+  {
+    "question": "Is there a watermark on my exports?",
+    "answer": "Free users have a watermark. Pro users can disable it in their profile settings.",
+    "keywords": "watermark,export,remove"
+  },
+  {
+    "question": "How does the AI diagnostic work?",
+    "answer": "It uses a rule-based system to check core services like the database and APIs, providing a dynamic SOP if anything fails.",
+    "keywords": "ai,diagnostic,sop,health"
+  }
+]

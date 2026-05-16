@@ -1,0 +1,166 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  url      = env("DATABASE_URL")
+  provider = "sqlite"
+}
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  name          String?
+  role          Role      @default(USER)
+  isPro         Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  deletedAt     DateTime?
+  actions       UserAction[]
+  achievements  UserAchievement[]
+  subscriptions Subscriber?
+  communityPosts CommunityPost[]
+  familyTrees   FamilyTree[]
+  edits         WikiEdit[]
+  referrals     Referral[] @relation("Referrer")
+  referredBy    Referral?  @relation("Referred")
+  wallet        RewardWallet?
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model Referral {
+  id          String   @id @default(cuid())
+  referrerId  String
+  referrer    User     @relation("Referrer", fields: [referrerId], references: [id])
+  referredId  String   @unique
+  referred    User     @relation("Referred", fields: [referredId], references: [id])
+  status      String   @default("PENDING") // PENDING, SUCCESS
+  createdAt   DateTime @default(now())
+}
+
+model RewardWallet {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id])
+  points    Int      @default(0)
+  updatedAt DateTime @updatedAt
+}
+
+model CommunityPost {
+  id          String    @id @default(cuid())
+  title       String
+  content     String
+  type        PostType  // STORY, HISTORY, QUERY
+  status      Status    @default(PENDING)
+  userId      String
+  user        User      @relation(fields: [userId], references: [id])
+  createdAt   DateTime  @default(now())
+  moderatedAt DateTime?
+}
+
+enum PostType {
+  STORY
+  HISTORY
+  QUERY
+}
+
+enum Status {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model FamilyTree {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id])
+  name        String
+  data        String    // stores tree structure as JSON string
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model WikiEdit {
+  id          String    @id @default(cuid())
+  pageId      String
+  content     String
+  version     Int
+  userId      String
+  user        User      @relation(fields: [userId], references: [id])
+  createdAt   DateTime  @default(now())
+}
+
+model UserAction {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  action    String
+  metadata  String?  // JSON string
+  createdAt DateTime @default(now())
+}
+
+model UserAchievement {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id])
+  achievementId String
+  earnedAt      DateTime @default(now())
+}
+
+model AdminLog {
+  id          String   @id @default(cuid())
+  level       Int      // 1, 2, 3
+  title       String
+  message     String
+  sop         String?
+  resolved    Boolean  @default(false)
+  createdAt   DateTime @default(now())
+}
+
+model DailyHealthCheck {
+  id          String   @id @default(cuid())
+  status      String
+  alarmLevel  Int
+  details     String?  // JSON string
+  createdAt   DateTime @default(now())
+}
+
+model Subscriber {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  userId    String?  @unique
+  user      User?    @relation(fields: [userId], references: [id])
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+model Faq {
+  id        String   @id @default(cuid())
+  question  String
+  answer    String
+  keywords  String   // Comma-separated
+  createdAt DateTime @default(now())
+}
+
+model KnowledgeArticle {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  title     String
+  content   String
+  category  String
+  tags      String   // Comma-separated
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model MemoryInsight {
+  id        String   @id @default(cuid())
+  type      String   // success, failure, correction, preference, pattern
+  content   String
+  metadata  String?  // JSON
+  createdAt DateTime @default(now())
+}

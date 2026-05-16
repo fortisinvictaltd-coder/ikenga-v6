@@ -1,0 +1,25 @@
+{
+  "ahiajoku": [
+    {"year": 1979, "lecturer": "Prof. Chinua Achebe", "title": "The Igbo World and Its Arts", "citation": "Achebe (1979)", "keyPoints": ["Art as identity", "Igbo cosmology"]},
+    {"year": 1980, "lecturer": "Prof. E. N. Emenanjo", "title": "Igbo Language: Problems and Prospects", "citation": "Emenanjo (1980)", "keyPoints": ["Orthography", "Language preservation"]},
+    {"year": 1981, "lecturer": "Prof. Ben Obumselu", "title": "Igbo Literature and the Writer", "citation": "Obumselu (1981)", "keyPoints": ["Literary aesthetics", "Role of the writer"]},
+    {"year": 1982, "lecturer": "Prof. M. J. C. Echeruo", "title": "Ahamefula: A Matter of Identity", "citation": "Echeruo (1982)", "keyPoints": ["Naming and identity", "Cultural survival"]},
+    {"year": 1983, "lecturer": "Prof. Don C. Ohadike", "title": "Igbo Economy and Global Trade", "citation": "Ohadike (1983)", "keyPoints": ["Trade history", "Economic resilience"]},
+    {"year": 1984, "lecturer": "Prof. Adiele Afigbo", "title": "The Igbo and Their Neighbours", "citation": "Afigbo (1984)", "keyPoints": ["Political systems", "Inter-ethnic relations"]},
+    {"year": 1985, "lecturer": "Prof. M. A. Onwuejeogwu", "title": "The Igbo Civilisation", "citation": "Onwuejeogwu (1985)", "keyPoints": ["Nri heritage", "Civilisational origins"]},
+    {"year": 1986, "lecturer": "Prof. Victor Uchendu", "title": "The Igbo Family and Social Change", "citation": "Uchendu (1986)", "keyPoints": ["Social structure", "Colonial impact"]},
+    {"year": 1987, "lecturer": "Msgr. Prof. Theophilus Okere", "title": "Igbo Philosophy", "citation": "Okere (1987)", "keyPoints": ["Ontology", "Communitarian ethics"]},
+    {"year": 1988, "lecturer": "Prof. Pius Okigbo", "title": "Igbo Economy in the 20th Century", "citation": "Okigbo (1988)", "keyPoints": ["Post-war recovery", "Future economic planning"]},
+    {"year": 1989, "lecturer": "Prof. S. N. C. Anyanwu", "title": "Igbo Education", "citation": "Anyanwu (1989)", "keyPoints": ["Traditional education", "Modern schooling"]},
+    {"year": 2023, "lecturer": "Prof. Maurice Iwu", "title": "The Igbo and the Global Future", "citation": "Iwu (2023)", "keyPoints": ["Biotechnology", "Strategic asset"]}
+  ],
+  "odenigbo": [
+    {"year": 1986, "lecturer": "Msgr. Prof. Theophilus Okere", "title": "The Church and Igbo Culture", "citation": "Okere (1986)", "keyPoints": ["Inculturation", "Tradition vs Faith"]},
+    {"year": 1996, "lecturer": "Rev. Prof. Peter Nlemadim", "title": "Igbo Theology and Morality", "citation": "Nlemadim (1996)", "keyPoints": ["Moral foundation", "Omenala"]},
+    {"year": 2004, "lecturer": "Rev. Fr. Prof. Paulinus Odozor", "title": "Igbo Ethics and Christian Morality", "citation": "Odozor (2004)", "keyPoints": ["Synthesis of faith", "Heritage ethics"]},
+    {"year": 2008, "lecturer": "Rev. Fr. Prof. George Ehusani", "title": "Igbo Spirituality and Development", "citation": "Ehusani (2008)", "keyPoints": ["Human rights", "Growth drivers"]},
+    {"year": 2011, "lecturer": "Rev. Sr. Prof. Mary Gloria Njoku", "title": "Women in Igbo Church and Society", "citation": "Njoku (2011)", "keyPoints": ["Feminine principle", "Leadership"]},
+    {"year": 2019, "lecturer": "Kate Oji", "title": "Nwanyi Odenigbo", "citation": "Oji (2019)", "keyPoints": ["Female scholars", "Gender equality"]},
+    {"year": 2022, "lecturer": "Prof. Pat Utomi", "title": "Values and the Igbo Character", "citation": "Utomi (2022)", "keyPoints": ["Integrity", "Reclaiming system"]}
+  ]
+}
